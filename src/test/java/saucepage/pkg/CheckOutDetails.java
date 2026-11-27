@@ -27,6 +27,7 @@ public class CheckOutDetails {
 		PageFactory.initElements(driver, this);
 	}
 	public void inputCheckout(String FN,String LN,String ZI ) {
+		System.out.println("testing Github");
 		firstname.sendKeys(FN);
 		lastname.sendKeys(LN);
 		zip.sendKeys(ZI);
